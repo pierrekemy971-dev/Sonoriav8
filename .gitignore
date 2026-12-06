@@ -1,0 +1,13 @@
+.dart_tool/
+.packages
+build/
+android/
+test/
+pubspec.lock
+google-services.json
+*.iml
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+server/__pycache__/
+server/data/
